@@ -1,6 +1,11 @@
 Welcome to the asuswrt-merlin wiki!
 When the Ubuntu installer has finished you can fire up terminal
 
+[How to build asuswrt-merlin on Ubuntu](https://github.com/RMerl/asuswrt-merlin.ng/wiki/Compile-Firmware-from-source-using-Ubuntu)
+
+
+
+
 Fire up a terminal CTRL+ALT+T
 Manually preparing the build environment
 We are going to download some packages ( I am sure there are some you don't need, but this is how I got it working and you can delete Ubuntu afterward so who cares right ? )
