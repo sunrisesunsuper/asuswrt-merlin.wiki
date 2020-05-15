@@ -1,4 +1,5 @@
 Welcome to the asuswrt-merlin wiki!
+
 When the Ubuntu installer has finished you can fire up terminal
 
 [How to build asuswrt-merlin on Ubuntu](https://github.com/RMerl/asuswrt-merlin.ng/wiki/Compile-Firmware-from-source-using-Ubuntu)
@@ -17,9 +18,11 @@ subversion tar texinfo zlib1g zlib1g-dev git-core gettext libexpat1-dev libssl-d
 python libxml-parser-perl gcc-multilib gconf-editor libxml2-dev g++-multilib gitk libncurses5 mtd-utils \
 libncurses5-dev libvorbis-dev git autopoint autogen sed build-essential intltool libelf1:i386 libglib2.0-dev \
 xutils-dev lib32z1-dev lib32stdc++6 xsltproc gtk-doc-tools
+
 If you have Ubuntu x64 edition then you need lib32z1-dev and lib32stdc++6
 
 sudo apt-get install lib32z1-dev lib32stdc++6
+
 If you are ready, install these packages & make yourself a well deserved coffee or have a cold beer.
 
 Now we are going to download RMerlin's hard work.
